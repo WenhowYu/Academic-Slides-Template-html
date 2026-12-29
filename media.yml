@@ -1,0 +1,8 @@
+# 按照 docs/examples/materials.yml 登记自己的素材，在主稿页首写 @asset 键名。
+# overview:
+#   type: image
+#   src: assets/overview.svg
+#   caption: 研究流程
+#   en: Study design
+#   credit: 作者绘制
+#   cite: paperKey

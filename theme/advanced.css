@@ -1,0 +1,189 @@
+/* Scientific slide components */
+.sheet .derivation {
+  width: min(1260px, 100%);
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.sheet .proof-step {
+  display: grid;
+  grid-template-columns: 64px 1fr minmax(260px, 31%);
+  gap: 28px;
+  align-items: center;
+  min-height: 120px;
+  padding: 20px 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+}
+.sheet .proof-step > span:first-child {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  font: 600 21px var(--mono);
+  color: var(--accent);
+}
+.sheet .proof-step > .katex-display {
+  margin: 0;
+  font-size: 1.08em;
+  color: var(--ink);
+}
+.sheet .proof-step > div:last-child {
+  font-size: 26px;
+  line-height: 1.42;
+  color: var(--sub);
+  border-left: 2px solid var(--rule);
+  padding-left: 22px;
+}
+.sheet .math-change {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 1px 6px;
+}
+.sheet .proof-step.current-fragment {
+  border-color: var(--accent);
+  border-left-width: 4px;
+}
+.sheet .asset-caption {
+  font-size: 22px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 12px;
+}
+.sheet .attachment .plot {
+  max-width: 1120px;
+}
+.sheet .attachment .vector .art svg {
+  height: 350px;
+}
+.space3d {
+  width: 100%;
+  max-width: 1330px;
+  margin-inline: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 20px 16px;
+  box-shadow: var(--shadow-soft);
+}
+.space3d canvas {
+  display: block;
+  width: 100%;
+  touch-action: none;
+  cursor: grab;
+  border-radius: 8px;
+}
+.space3d canvas:active {
+  cursor: grabbing;
+}
+.space-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: center;
+  color: var(--sub);
+  font: 22px var(--body);
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  margin-top: 8px;
+}
+.space-controls button {
+  border: 1px solid var(--border);
+  background: var(--surface-strong);
+  color: var(--accent);
+  border-radius: 8px;
+  padding: 4px 13px;
+  font-weight: 600;
+}
+.space-controls input {
+  flex: 1;
+  max-width: 410px;
+  accent-color: var(--accent);
+}
+.space-controls output {
+  font: 550 20px var(--mono);
+  min-width: 135px;
+}
+.space-controls span {
+  font-size: 20px;
+  color: var(--muted);
+}
+dialog.search-panel {
+  width: min(800px, 92vw);
+  padding: 24px;
+  color: #eee;
+  background: #171b22;
+}
+.search-panel header,
+.search-panel nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.search-panel nav {
+  margin: 14px 0;
+  flex-wrap: wrap;
+}
+.search-panel input {
+  min-width: 0;
+  flex: 1;
+  font: 500 20px var(--body);
+  background: #232a35;
+  color: white;
+  border: 1px solid #3c4759;
+  border-radius: 9px;
+  padding: 14px;
+}
+.search-panel input::placeholder {
+  color: #9eacbd;
+}
+.search-panel button,
+.presenter .search-panel button {
+  float: none;
+  background: none;
+  border: 0;
+  padding: 8px 14px;
+  font: 500 16px var(--body);
+  height: auto;
+  color: #f6f6f6;
+}
+.search-panel .matches {
+  max-height: 48vh;
+  overflow: auto;
+  margin-bottom: 14px;
+}
+.search-panel .matches button,
+.presenter .search-panel .matches button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 20px;
+  border-bottom: 1px solid #2e3642;
+}
+.search-panel small {
+  display: block;
+  color: #9fb2b8;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.search-panel button:is(:hover, [aria-current='true'], [aria-pressed='true']),
+.presenter .search-panel button:is(:hover, [aria-current='true'], [aria-pressed='true']) {
+  background: #1d443c;
+  color: #9bf2d8;
+}
+@media print {
+  .space-controls {
+    display: none;
+  }
+  .sheet .proof-step.current-fragment {
+    border-color: var(--border);
+    border-left-width: 1px;
+  }
+}

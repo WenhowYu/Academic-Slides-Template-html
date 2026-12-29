@@ -1,0 +1,9 @@
+node_modules/
+dist/
+exports/
+.DS_Store
+*.log
+.slide-history/
+.env
+.env.*
+Thumbs.db

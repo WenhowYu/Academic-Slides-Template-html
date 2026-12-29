@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="edit-token" content="__EDIT_TOKEN__" />
+    <link rel="icon" href="data:," />
+    <title>图文微调 · Research Slides</title>
+    <link rel="stylesheet" href="/lib/katex.min.css" />
+    <link rel="stylesheet" href="/theme.css" />
+    <link rel="stylesheet" href="/_edit/editor.css" />
+  </head>
+  <body class="guide editor">
+    <header class="ed-top">
+      <div class="ed-brand">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="#006957" />
+          <path d="M7 9h13M7 14h9M7 19h5M7 24h5" stroke="white" stroke-width="2" stroke-linecap="round" />
+          <path d="m15 24 1-4 8-8 3 3-8 8-4 1Z" fill="#adf6ce" />
+        </svg>
+        <strong>图文微调</strong>
+        <span id="file">slides.md</span>
+      </div>
+      <div class="ed-select">
+        <select id="language" aria-label="语言"></select>
+        <select id="length" aria-label="时长"></select>
+      </div>
+      <div class="ed-ops">
+        <button id="undo" title="撤销" aria-label="撤销" disabled>
+          <svg viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M3 11h12a6 6 0 0 1 6 6v2" /></svg>
+        </button>
+        <button id="redo" title="重做" aria-label="重做" disabled>
+          <svg viewBox="0 0 24 24"><path d="m15 5 6 6-6 6m6-6H9a6 6 0 0 0-6 6v2" /></svg>
+        </button>
+        <button id="review" disabled>已同步</button>
+        <a id="show" target="_blank" rel="noopener"
+          ><svg viewBox="0 0 24 24"><path d="M5 4v16l14-8Z" /></svg>放映</a
+        >
+        <button id="save" class="primary" disabled>保存<span class="shortcut">⌘ S</span></button>
+      </div>
+    </header>
+    <div class="ed-main">
+      <aside class="ed-side">
+        <div><strong>幻灯片</strong><span id="total"></span></div>
+        <nav id="strip" aria-label="切换页面"></nav>
+      </aside>
+      <main class="ed-work">
+        <div id="formatBar" role="group" aria-label="排版工具">
+          <div id="textTools" class="format-tools">
+            <span class="format-name" id="textKind">文字</span>
+            <div class="field-group">
+              <button id="smaller" title="减小字号" aria-label="减小字号">−</button>
+              <input
+                id="fontSize"
+                type="number"
+                aria-label="字号"
+                title="字号（px）"
+                min="8"
+                max="240"
+                placeholder="字号"
+              />
+              <span>px</span>
+              <button id="larger" title="增大字号" aria-label="增大字号">+</button>
+            </div>
+            <i class="rule"></i>
+            <div id="marksBar" role="group" aria-label="选中文字的样式">
+              <button
+                data-mark="bold"
+                id="bold"
+                aria-label="加粗"
+                aria-pressed="false"
+                title="加粗 (⌘ / Ctrl B)"
+                disabled
+              >
+                B
+              </button>
+              <button
+                data-mark="italic"
+                id="italic"
+                aria-label="斜体"
+                aria-pressed="false"
+                title="斜体 (⌘ / Ctrl I)"
+                disabled
+              >
+                I
+              </button>
+              <button
+                data-mark="underline"
+                id="underline"
+                aria-label="下划线"
+                aria-pressed="false"
+                title="下划线 (⌘ / Ctrl U)"
+                disabled
+              >
+                U
+              </button>
+            </div>
+            <i class="rule"></i>
+            <div class="field-group" title="先选中文字，再设置颜色">
+              <input type="color" id="fontColor" aria-label="文字颜色" value="#162e2b" />
+              <input
+                type="text"
+                id="hexColor"
+                aria-label="颜色十六进制值"
+                spellcheck="false"
+                maxlength="7"
+                placeholder="选字改色"
+              />
+            </div>
+            <div class="palette" aria-label="常用颜色">
+              <button data-color="#162e2b" aria-label="墨黑" title="墨黑"></button>
+              <button data-color="#ffffff" aria-label="白色" title="白色"></button>
+              <button data-color="#087660" aria-label="松绿" title="松绿"></button>
+              <button data-color="#1d54bf" aria-label="靛蓝" title="靛蓝"></button>
+              <button data-color="#bb432c" aria-label="砖红" title="砖红"></button>
+              <button data-color="#e59923" aria-label="琥珀" title="琥珀"></button>
+            </div>
+          </div>
+          <div id="imageTools" class="format-tools" hidden>
+            <span class="format-name">图片</span>
+            <label class="field-group" title="水平偏移（px）"
+              >X<input id="imageX" type="number" aria-label="水平偏移" min="-1600" max="1600"
+            /></label>
+            <label class="field-group" title="垂直偏移（px）"
+              >Y<input id="imageY" type="number" aria-label="垂直偏移" min="-900" max="900"
+            /></label>
+            <i class="rule"></i>
+            <label class="field-group" title="保持宽高比"
+              >缩放<input id="imageScale" type="number" aria-label="缩放百分比" min="5" max="400" />%</label
+            >
+            <button id="centerImage" title="将图片移到画布中央">居中</button>
+          </div>
+          <i class="rule"></i>
+          <button id="resetFormat" title="恢复选中对象的默认样式">恢复默认</button>
+          <select id="imagePicker" hidden aria-label="选择图片" title="选择本页图片"></select>
+        </div>
+        <div class="ed-info">
+          <div class="ed-pager">
+            <button id="prev" title="上一页" aria-label="上一页">‹</button>
+            <span id="position"></span>
+            <button id="next" title="下一页" aria-label="下一页">›</button>
+          </div>
+          <div class="context"><span id="hint" role="status"></span><span id="overflow"></span></div>
+          <button id="marks" aria-pressed="true">标出可改文字</button>
+        </div>
+        <div class="ed-stage">
+          <div id="canvas" class="frame"></div>
+          <div id="imageBox" hidden>
+            <button data-corner="nw" aria-label="拖拽左上角缩放"></button>
+            <button data-corner="ne" aria-label="拖拽右上角缩放"></button>
+            <button data-corner="se" aria-label="拖拽右下角缩放"></button>
+            <button data-corner="sw" aria-label="拖拽左下角缩放"></button>
+          </div>
+          <p id="loading">正在读取主稿…</p>
+        </div>
+        <aside class="ed-notes">
+          <button id="toggleNotes" aria-expanded="true">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16v12l-4 4H4zM8 9h8m-8 5h6" /></svg>演讲备注
+          </button>
+          <div id="notes"></div>
+        </aside>
+      </main>
+    </div>
+    <div class="ed-notify" role="status" id="message" hidden></div>
+    <dialog id="changes">
+      <header>
+        <h2>检查修改</h2>
+        <button id="close" aria-label="关闭">×</button>
+      </header>
+      <p id="details"></p>
+      <div id="differences"></div>
+      <footer>
+        <button id="discard">放弃全部修改</button><button id="copy">复制修改</button
+        ><button id="confirm" class="primary">保存到源稿</button>
+      </footer>
+    </dialog>
+    <script src="/advanced.js"></script>
+    <script src="/player.js"></script>
+    <script type="module" src="/_edit/editor.js"></script>
+  </body>
+</html>

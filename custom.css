@@ -1,0 +1,22 @@
+/* 每份报告的样式覆盖放在这里。主色优先修改 slides.md 顶部的 accent。
+   例如，在某页使用 @class compact 后，以下样式就只在该页生效。 */
+.sheet.compact .copy {
+  font-size: 27px;
+}
+.sheet.compact table {
+  font-size: 25px;
+}
+.sheet.compact td,
+.sheet.compact th {
+  padding-block: 14px;
+}
+.sheet.compact.cards li,
+.sheet.compact.metrics li {
+  padding: 26px 28px;
+}
+
+/* 标题较长时，给封面加 @class long-title */
+.sheet.cover.long-title .paper h1 {
+  font-size: 70px;
+  line-height: 1.2;
+}

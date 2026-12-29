@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 410" fill="currentColor">
+  <defs>
+    <marker id="head" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="var(--muted)"/></marker>
+    <g id="sample" fill="none" stroke-width="4" stroke-linejoin="round">
+      <rect width="225" height="146" rx="8" fill="var(--canvas)" stroke="var(--muted)" stroke-width="2.5"/>
+      <path d="M20 90 38 85 64 110 86 42 108 76 127 24 157 90 173 72 205 76" stroke="var(--accent)"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="var(--muted)" stroke-width="4" marker-end="url(#head)">
+    <path d="M383 177H488"/><path d="M893 177H998"/>
+  </g>
+  <g id="sample-set" transform="translate(178,0)">
+    <rect x="-169" y="22" width="338" height="374" fill="transparent"/>
+    <use href="#sample" x="-143" y="74"/><use href="#sample" x="-113" y="104"/><use href="#sample" x="-83" y="134"/>
+    <text text-anchor="middle" font-size="34" font-weight="600" y="345">采集信号</text>
+    <text text-anchor="middle" fill="var(--muted)" font-size="23" y="387">独立重复测量</text>
+  </g>
+  <g id="encoding" transform="translate(690,0)">
+    <rect x="-169" y="22" width="338" height="374" fill="transparent"/>
+    <path d="M-134 77L0 109 -134 145 0 177 -134 213 0 245 -134 281
+      M-134 77L0 177 -134 281 M-134 145L0 245 M-134 213L0 109
+      M0 109L134 145 0 177 134 213 0 245 M0 109L134 213 M0 245L134 145" fill="none" stroke="var(--rule)" stroke-width="3"/>
+    <g fill="var(--muted)"><circle cx="-134" cy="77" r="17"/><circle cx="-134" cy="145" r="17"/><circle cx="-134" cy="213" r="17"/><circle cx="-134" cy="281" r="17"/></g>
+    <g fill="var(--accent)"><circle cy="109" r="21"/><circle cy="177" r="21"/><circle cy="245" r="21"/></g>
+    <circle cx="134" cy="145" r="17"/><circle cx="134" cy="213" r="17"/>
+    <text text-anchor="middle" font-size="34" font-weight="600" y="345">提取特征</text>
+    <text text-anchor="middle" fill="var(--muted)" font-size="23" y="387">学习低维表示</text>
+  </g>
+  <g id="results" transform="translate(1202,0)">
+    <rect x="-169" y="22" width="338" height="374" fill="transparent"/>
+    <path d="M-131 64V286H140" fill="none" stroke="var(--muted)" stroke-width="3"/>
+    <path d="M-95 244L-58 185 -11 131 37 117 80 83 128 81" fill="none" stroke="var(--accent)" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-95 244L-58 214 -11 181 37 163 80 150 128 148" fill="none" stroke="var(--muted)" stroke-width="5" stroke-dasharray="11 8"/>
+    <circle cx="128" cy="81" r="9" fill="var(--accent)"/>
+    <text text-anchor="middle" font-size="34" font-weight="600" y="345">对照评估</text>
+    <text text-anchor="middle" fill="var(--muted)" font-size="23" y="387">比较两组学习曲线</text>
+  </g>
+</svg>

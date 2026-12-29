@@ -1,0 +1,258 @@
+/* Shared only by the private deck and its presenter window. */
+.presenter .top {
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.presenter .top button:is(#practice, #finish, #past),
+.presenter #report button {
+  font: 550 16px/1.25 var(--body);
+  padding: 8px 15px;
+  float: none;
+  height: auto;
+}
+.presenter button#practice,
+.presenter #report #download {
+  background: #86e3c5;
+  color: #102e26;
+}
+.presenter #practice:hover,
+.presenter #report #download:hover {
+  background: #b4f7df;
+}
+.presenter button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.presenter #meter {
+  display: grid;
+  grid-template-columns: 1.1fr 1.3fr 1.3fr 0.72fr;
+  gap: 8px 20px;
+  margin: 16px 0 22px;
+  padding: 16px 22px 18px;
+  position: relative;
+  background: #23262b;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.presenter #meter span,
+.presenter #summary span {
+  display: block;
+  color: #b9c1c8;
+  font: 500 15px/1.4 var(--body);
+  margin-bottom: 5px;
+}
+.presenter #meter b,
+.presenter #summary b {
+  font: 500 clamp(19px, 2.2vw, 29px)/1.35 var(--mono);
+  color: #fff;
+}
+.presenter #meter #rec,
+.presenter #meter #remaining {
+  color: #92ebcd;
+}
+.presenter #meter.paused #rec {
+  color: #ffd38e;
+}
+.presenter #meter #remaining.late,
+.presenter #meter .late {
+  color: #ffaf87;
+}
+.presenter #track {
+  height: 4px;
+  position: absolute;
+  inset: auto 0 0;
+  background: #383e45;
+}
+.presenter #progress {
+  display: block;
+  height: 100%;
+  background: #76dcb8;
+}
+.presenter #progress.late {
+  background: #ffad81;
+}
+.presenter #report {
+  width: min(1060px, 94vw);
+  max-height: 94vh;
+  color: #edf0f3;
+  background: #1b1e22;
+  overflow: auto;
+  border: 1px solid #474e53;
+  padding: 24px 30px;
+  border-radius: 14px;
+}
+.presenter #report header,
+.presenter #report .switch {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.presenter #report h2 {
+  margin: 0 auto 0 0;
+  font: 650 27px var(--heading);
+}
+.presenter #runs {
+  background: #262b30;
+  color: white;
+  font: 16px var(--body);
+  padding: 7px 10px;
+  max-width: 100%;
+  border: 1px solid #50565a;
+  border-radius: 6px;
+}
+.presenter #report #closeReport {
+  font-size: 23px;
+  padding: 4px;
+}
+.presenter #summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 24px 0 0;
+  padding: 16px 20px;
+  background: #272b31;
+  border-radius: 9px;
+}
+.presenter #summary small {
+  color: #bbc3c8;
+  font-size: 14px;
+  display: block;
+  max-height: 58px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.presenter #advice {
+  font: 500 17px/1.5 var(--body);
+  color: #f7d292;
+  display: block;
+  margin: 16px 0 20px;
+}
+.presenter #report .switch button[aria-pressed='true'] {
+  color: #9ef6d2;
+  background: #29493f;
+}
+.presenter #report #download {
+  margin-left: auto;
+}
+.presenter #report .scroll {
+  margin-top: 15px;
+  max-height: 44vh;
+  overflow: auto;
+}
+.presenter #report table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font: 500 16px var(--mono);
+  white-space: nowrap;
+}
+.presenter #report :is(td, th) {
+  border-bottom: 1px solid #3c4148;
+  padding: 12px;
+}
+.presenter #report th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #1b1e22;
+  font: 500 14px var(--body);
+  color: #c0c7d1;
+}
+.presenter #report :is(td, th):is(:first-child, :nth-child(2)) {
+  text-align: left;
+  padding-left: 0;
+}
+.presenter #report td:nth-child(2) {
+  font: 500 17px var(--body);
+  width: 55%;
+  min-width: 215px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.presenter #report :is([data-retry], [data-attempt]) {
+  background: none;
+  text-align: left;
+  padding: 0;
+  color: #e8edef;
+}
+.presenter #report :is([data-retry], [data-attempt]):hover {
+  color: #9ef6d2;
+}
+.presenter #report .over td:nth-child(5) {
+  color: #ffad81;
+}
+.presenter #report .missed td {
+  color: #a9b3c1;
+}
+.presenter #report .scale {
+  position: relative;
+  background: #333a40;
+  height: 5px;
+  border-radius: 3px;
+  margin-top: 9px;
+}
+.presenter #report .scale i {
+  background: #7bd9ba;
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+}
+.presenter #report .over i {
+  background: #ffad81;
+}
+.presenter #report .scale b {
+  background: #d9e2eb;
+  display: block;
+  height: 11px;
+  width: 2px;
+  position: absolute;
+  top: -3px;
+}
+.presenter #retention {
+  margin-top: 16px;
+  color: #b9c3ce;
+  font: 15px var(--body);
+}
+@media (max-width: 900px) {
+  .presenter #meter,
+  .presenter #summary {
+    grid-template-columns: 1fr 1fr;
+  }
+  .presenter #report {
+    padding: 20px;
+  }
+}
+@media (max-width: 520px) {
+  .presenter #meter b {
+    font-size: 15px;
+  }
+  .presenter .views {
+    grid-template-columns: 1fr;
+  }
+  .presenter .views > div:last-child {
+    display: none;
+  }
+}
+
+.presenter #pace {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: -10px 0 14px;
+  color: #9cdcc8;
+  font-size: 16px;
+}
+.presenter #paceHint {
+  flex: 1;
+}
+.presenter #paceHint.slow {
+  color: #ffd391;
+}
+.presenter #pace button {
+  font: 500 15px var(--body);
+  padding: 6px 12px;
+}
+.presenter #skipOptional {
+  background: #346456;
+}

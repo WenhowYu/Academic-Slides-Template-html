@@ -1,0 +1,678 @@
+/* Curated academic palettes. Body sets the deck palette; sections may override via @theme. */
+[data-theme] {
+  --heading: Manrope, var(--cn);
+  --body: Plex, var(--cn);
+  --radius: 14px;
+  --shadow: 0 10px 28px rgba(15, 23, 28, 0.06), 0 1px 3px rgba(15, 23, 28, 0.04);
+  --shadow-soft: 0 4px 16px rgba(15, 23, 28, 0.045), 0 1px 2px rgba(15, 23, 28, 0.03);
+  --series-b: #2b6cb0;
+  --series-c: #c2572d;
+  --series-d: #8b468c;
+  --series-e: #9b7a1f;
+}
+
+/* 1. Jade Editorial (Default) */
+[data-theme='light'] {
+  --canvas: #f6f5f0;
+  --surface: #ffffff;
+  --surface-strong: #eeede6;
+  --accent-soft: #e4f1ec;
+  --spotlight-bg: #112926;
+  --spotlight-ink: #faf9f5;
+  --spotlight-sub: #cfe0dc;
+  --ink: #141918;
+  --sub: #3a4240;
+  --muted: #5a6561;
+  --rule: #dcddd6;
+  --border: #dfe1da;
+  --bar: #949da1;
+  --accent: #0b6b58;
+  --cover-accent: #7be6c4;
+  --hero: linear-gradient(125deg, #0b1617 0%, #102a27 56%, #18423b 100%);
+  --light-cover-bg: #f6f5f0;
+  --light-cover-ink: #141918;
+  --light-cover-sub: #3a4240;
+  --light-cover-muted: #5a6561;
+  --light-cover-rule: #d5d8d0;
+  --light-cover-accent: #0b6b58;
+}
+
+/* 2. Swiss Cobalt */
+[data-theme='cobalt'] {
+  --canvas: #f6f8fc;
+  --surface: #ffffff;
+  --surface-strong: #ebf0f8;
+  --accent-soft: #e6eefc;
+  --spotlight-bg: #0f2557;
+  --spotlight-ink: #f8fbff;
+  --spotlight-sub: #cad8f0;
+  --ink: #0d1829;
+  --sub: #33435e;
+  --muted: #576882;
+  --rule: #d6e0ee;
+  --border: #d9e2f0;
+  --bar: #8d9fb8;
+  --accent: #1b4fd6;
+  --cover-accent: #8ec5ff;
+  --hero: linear-gradient(125deg, #07122b 0%, #0e245c 55%, #1640a3 100%);
+  --series-b: #0d7a64;
+  --light-cover-bg: #f6f8fc;
+  --light-cover-ink: #0d1829;
+  --light-cover-sub: #33435e;
+  --light-cover-muted: #576882;
+  --light-cover-rule: #cfdbed;
+  --light-cover-accent: #1b4fd6;
+}
+
+/* 3. Academic Serif / Paper */
+[data-theme='paper'] {
+  --heading: Georgia, 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+  --canvas: #faf5ec;
+  --surface: #fffdf8;
+  --surface-strong: #f0e8d9;
+  --accent-soft: #f6e7e4;
+  --spotlight-bg: #2e181a;
+  --spotlight-ink: #fdf9f3;
+  --spotlight-sub: #dfd0cc;
+  --ink: #231a16;
+  --sub: #473931;
+  --muted: #706056;
+  --rule: #ded3c1;
+  --border: #e3d8c7;
+  --bar: #ab9b87;
+  --accent: #9c2f2b;
+  --cover-accent: #f3c496;
+  --hero: linear-gradient(125deg, #1b1113 0%, #34181b 55%, #552124 100%);
+  --series-c: #15746b;
+  --light-cover-bg: #faf5ec;
+  --light-cover-ink: #231a16;
+  --light-cover-sub: #473931;
+  --light-cover-muted: #706056;
+  --light-cover-rule: #dad0be;
+  --light-cover-accent: #9c2f2b;
+}
+
+/* 4. Nordic Minimal Slate (NEW) */
+[data-theme='slate'] {
+  --canvas: #f3f4f7;
+  --surface: #ffffff;
+  --surface-strong: #e8eaef;
+  --accent-soft: #eaecfc;
+  --spotlight-bg: #161926;
+  --spotlight-ink: #f7f8fc;
+  --spotlight-sub: #c9cfe0;
+  --ink: #16181f;
+  --sub: #3c4150;
+  --muted: #5d6475;
+  --rule: #d8dce6;
+  --border: #dcdfe8;
+  --bar: #9097a8;
+  --accent: #3949d4;
+  --cover-accent: #a6b4ff;
+  --hero: linear-gradient(125deg, #101219 0%, #1b2036 58%, #283159 100%);
+  --series-b: #0e7c6b;
+  --series-c: #d1532a;
+  --light-cover-bg: #f3f4f7;
+  --light-cover-ink: #16181f;
+  --light-cover-sub: #3c4150;
+  --light-cover-muted: #5d6475;
+  --light-cover-rule: #d3d7e2;
+  --light-cover-accent: #3949d4;
+}
+
+/* 5. Botanical Mist Sage (NEW) */
+[data-theme='sage'] {
+  --canvas: #f2f5f1;
+  --surface: #ffffff;
+  --surface-strong: #e6ece5;
+  --accent-soft: #e2eee7;
+  --spotlight-bg: #1a2d24;
+  --spotlight-ink: #f6faf7;
+  --spotlight-sub: #cadbd2;
+  --ink: #17231d;
+  --sub: #394940;
+  --muted: #586960;
+  --rule: #d2ddd4;
+  --border: #d7e1d9;
+  --bar: #8fa197;
+  --accent: #275b45;
+  --cover-accent: #a8e6c6;
+  --hero: linear-gradient(125deg, #101c16 0%, #1c3328 58%, #294c3b 100%);
+  --series-b: #bd5634;
+  --series-c: #35679c;
+  --light-cover-bg: #f2f5f1;
+  --light-cover-ink: #17231d;
+  --light-cover-sub: #394940;
+  --light-cover-muted: #586960;
+  --light-cover-rule: #cdd9cf;
+  --light-cover-accent: #275b45;
+}
+
+/* 6. Oxford Linen (NEW) */
+[data-theme='oxford'] {
+  --heading: Georgia, 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+  --canvas: #f8f7f2;
+  --surface: #ffffff;
+  --surface-strong: #eceae0;
+  --accent-soft: #e6ecf4;
+  --spotlight-bg: #132642;
+  --spotlight-ink: #faf9f5;
+  --spotlight-sub: #cbd6e6;
+  --ink: #141f30;
+  --sub: #374559;
+  --muted: #5a687c;
+  --rule: #d8d9d2;
+  --border: #dddcd5;
+  --bar: #8d97a6;
+  --accent: #183a68;
+  --cover-accent: #e7c47a;
+  --hero: linear-gradient(125deg, #0b1629 0%, #132847 56%, #1f3e6b 100%);
+  --series-b: #a8721d;
+  --series-c: #257363;
+  --light-cover-bg: #f8f7f2;
+  --light-cover-ink: #141f30;
+  --light-cover-sub: #374559;
+  --light-cover-muted: #5a687c;
+  --light-cover-rule: #d4d6ce;
+  --light-cover-accent: #183a68;
+}
+
+/* 7. Obsidian Copper (Dark) */
+[data-theme='dark'],
+[data-theme='ocean'] {
+  --canvas: #0f1115;
+  --surface: #181b22;
+  --surface-strong: #222630;
+  --accent-soft: #2a211c;
+  --spotlight-bg: #232732;
+  --spotlight-ink: #f8f9fb;
+  --spotlight-sub: #ced4df;
+  --ink: #f5f6f8;
+  --sub: #c8cdd6;
+  --muted: #98a0ae;
+  --rule: #2e3440;
+  --border: #2c323e;
+  --bar: #6d7584;
+  --accent: #f5a973;
+  --cover-accent: #f7b787;
+  --hero: linear-gradient(125deg, #0b0d11 0%, #181920 55%, #2d201a 100%);
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.34), 0 1px 2px rgba(0, 0, 0, 0.22);
+  --shadow-soft: 0 6px 18px rgba(0, 0, 0, 0.24);
+  --series-b: #7db8ff;
+  --series-c: #7ce3b6;
+  --series-d: #ff94be;
+  --series-e: #e6d474;
+  --light-cover-bg: #161920;
+  --light-cover-ink: #f5f6f8;
+  --light-cover-sub: #c8cdd6;
+  --light-cover-muted: #98a0ae;
+  --light-cover-rule: #2e3440;
+  --light-cover-accent: #f5a973;
+}
+
+/* 8. Abyssal Teal (Ocean Dark) */
+[data-theme='ocean'] {
+  --canvas: #091826;
+  --surface: #102437;
+  --surface-strong: #17324b;
+  --accent-soft: #10323c;
+  --spotlight-bg: #133149;
+  --spotlight-ink: #f2fafe;
+  --spotlight-sub: #c5dde9;
+  --ink: #f0f8fc;
+  --sub: #c4dae8;
+  --muted: #8fb0c7;
+  --rule: #24435d;
+  --border: #22415a;
+  --bar: #6284a1;
+  --accent: #5ee4d6;
+  --cover-accent: #7bf2e3;
+  --hero: linear-gradient(125deg, #061220 0%, #0b243b 55%, #0d424f 100%);
+  --series-c: #ffb474;
+  --light-cover-bg: #0f2336;
+  --light-cover-ink: #f0f8fc;
+  --light-cover-sub: #c4dae8;
+  --light-cover-muted: #8fb0c7;
+  --light-cover-rule: #24435d;
+  --light-cover-accent: #5ee4d6;
+}
+
+section.sheet:is(.cover, .chapter, .closing):not(.light-cover) {
+  --accent: var(--cover-accent);
+}
+section.sheet:is(.cover, .chapter, .closing):not(:has(.backdrop)):not(.light-cover) {
+  --canvas: var(--hero);
+}
+
+/* ── Icons & Citations ─────────────────────────────────────────────────── */
+.sheet .lucide {
+  width: 1em;
+  height: 1em;
+  color: var(--accent);
+  vertical-align: -0.14em;
+  stroke-width: 1.85;
+  flex: none;
+}
+.inline-cite,
+.cite-index {
+  color: var(--accent);
+  font-family: var(--mono);
+}
+.inline-cite {
+  font-size: 0.58em;
+  vertical-align: super;
+  margin-inline: 0.14em;
+  line-height: 0;
+  font-weight: 600;
+}
+.bib-list {
+  padding: 0;
+  list-style: none;
+  font-size: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.sheet .bib-list li {
+  padding: 20px 26px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  gap: 22px;
+  align-items: baseline;
+  overflow-wrap: anywhere;
+}
+.sheet .bib-list .cite-index {
+  background: var(--accent-soft);
+  padding: 4px 11px;
+  border-radius: 7px;
+  font-size: 24px;
+  font-weight: 600;
+  flex: none;
+}
+.bib-list small {
+  display: block;
+  color: var(--muted);
+  margin-top: 6px;
+  font-size: 24px;
+}
+.sheet .bib-list b a {
+  color: var(--ink);
+}
+
+/* ── Ablation Tables ───────────────────────────────────────────────────── */
+.sheet .ablation :is(td, th):not(:first-child) {
+  text-align: right;
+}
+.sheet .ablation td strong {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 7px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ── SVG Scientific Plots ──────────────────────────────────────────────── */
+.plot {
+  max-width: 1220px;
+  width: 100%;
+  margin-inline: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 30px 16px;
+  box-shadow: var(--shadow-soft);
+}
+.plot svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  font: 24px var(--body);
+  font-variant-numeric: tabular-nums;
+  fill: var(--sub);
+}
+.plot .tick {
+  fill: var(--muted);
+  font-size: 23px;
+}
+.plot .axis-label {
+  fill: var(--sub);
+  font-weight: 500;
+  font-size: 24px;
+}
+.plot .gridline {
+  stroke: var(--rule);
+  stroke-width: 1.3;
+  stroke-dasharray: 4 6;
+}
+.plot .axis {
+  stroke: var(--muted);
+  stroke-width: 1.8;
+}
+.plot .s0 {
+  color: var(--accent);
+}
+.plot .s1 {
+  color: var(--series-b);
+}
+.plot .s2 {
+  color: var(--series-c);
+}
+.plot .s3 {
+  color: var(--series-d);
+}
+.plot .s4 {
+  color: var(--series-e);
+}
+.plot .series {
+  stroke: currentColor;
+  fill: var(--surface);
+  stroke-width: 3.5;
+  transition: opacity 0.18s;
+}
+.plot.bar .errors {
+  stroke: var(--ink);
+}
+.plot .errors {
+  stroke-width: 2.2;
+}
+.plot .point:hover {
+  stroke-width: 5.5;
+}
+.plot .legend,
+.vector .phases {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+}
+.plot .legend {
+  margin-bottom: 8px;
+}
+.plot button,
+.vector button {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--sub);
+  font: 550 24px/1.3 var(--body);
+  padding: 5px 14px;
+  border-radius: 999px;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.plot button::before {
+  content: '';
+  display: inline-block;
+  margin-right: 10px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: 0.04em;
+}
+.plot button:nth-child(even)::before {
+  border-radius: 3px;
+}
+.vector {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 26px 18px;
+  box-shadow: var(--shadow-soft);
+}
+.vector .art svg {
+  display: block;
+  width: 100%;
+  height: 396px;
+  color: var(--ink);
+}
+.vector .phases {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+}
+.vector [data-focus] {
+  cursor: pointer;
+  transition: opacity 0.25s;
+}
+.vector button span {
+  margin-right: 6px;
+  font: 600 21px var(--mono);
+  color: var(--accent);
+}
+.vector button:hover,
+.plot button:hover,
+.vector button[aria-pressed='true']:not([data-step='-1']) {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.vector button[aria-pressed='true'] {
+  color: var(--accent);
+}
+.vector-step {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+@media screen {
+  .plot .off {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .plot .legend [aria-pressed='false'] {
+    opacity: 0.5;
+    text-decoration: line-through;
+  }
+  .vector .dim {
+    opacity: 0.16;
+  }
+}
+
+/* ── Presenter Theme Picker Modal ──────────────────────────────────────── */
+.tools {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+dialog.theme-menu {
+  width: min(580px, 94vw);
+}
+.theme-menu .theme-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.theme-menu button {
+  float: none;
+  display: flex;
+  width: 100%;
+  height: auto;
+  padding: 12px 14px;
+  gap: 12px;
+  align-items: center;
+  font: 550 17px var(--body);
+  border: 1px solid #ffffff1a;
+  border-radius: 10px;
+  background: #ffffff08;
+}
+.theme-menu button:hover {
+  background: #ffffff16;
+}
+.theme-menu button[aria-pressed='true'] {
+  background: #ffffff1e;
+  border-color: #f7b787;
+}
+.theme-menu i {
+  background: linear-gradient(125deg, var(--canvas) 48%, var(--surface) 48%, var(--surface) 74%, var(--accent) 74%);
+  width: 48px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px solid #ffffff30;
+  flex: none;
+}
+.theme-menu small {
+  font: 13px var(--mono);
+  color: #aab2c0;
+  margin-left: auto;
+}
+.theme-menu p {
+  font-size: 14px;
+  color: #aeb6c4;
+  margin: 0;
+}
+
+/* ── Ink & Laser Annotations ───────────────────────────────────────────── */
+.reveal .slides .sheet .ink-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 15;
+  overflow: hidden;
+  pointer-events: none;
+}
+body[data-mode] .slides .sheet.present .ink-layer {
+  pointer-events: auto;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+}
+body[data-mode='laser'] .slides .sheet.present .ink-layer {
+  cursor: none;
+}
+body[data-mode='erase'] .slides .sheet.present .ink-layer path {
+  pointer-events: stroke;
+  cursor: cell;
+}
+.laser-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  z-index: 40;
+  background: #ff302d;
+  border: 2px solid white;
+  box-shadow:
+    0 0 5px #870006,
+    0 0 18px 5px #ff2626a6;
+  pointer-events: none;
+}
+.ink-tools {
+  position: fixed;
+  z-index: 52;
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: max-content;
+  max-width: 97vw;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: max(10px, env(safe-area-inset-bottom));
+  padding: 6px;
+  background: #151a22ee;
+  box-shadow: 0 8px 28px #0004;
+  border-radius: 12px;
+  border: 1px solid #ffffff2a;
+}
+.ink-tools[hidden] {
+  display: none;
+}
+.ink-tools button {
+  border: none;
+  background: none;
+  color: white;
+  font: 500 15px var(--body);
+  padding: 7px 10px;
+  border-radius: 7px;
+}
+.ink-tools button:is(:hover, [aria-pressed='true']) {
+  background: #ffffff28;
+}
+.ink-tools button[disabled] {
+  opacity: 0.4;
+  cursor: default;
+}
+.ink-tools [data-color] {
+  height: 33px;
+  width: 30px;
+  padding: 5px;
+}
+.ink-tools [data-color]::before {
+  content: '';
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--swatch);
+}
+.ink-tools [data-color][aria-pressed='true']::before {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+@media print {
+  .ink-tools,
+  .ink-layer,
+  .laser-dot,
+  .tools,
+  dialog {
+    display: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .plot .series,
+  .vector [data-focus],
+  .track i {
+    transition: none;
+  }
+}
+
+.vector button[data-zoom] {
+  border: 1px solid var(--border);
+  font-size: 22px;
+  padding: 5px 16px;
+}
+.vector button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+@media print {
+  .vector [data-zoom] {
+    display: none;
+  }
+}
+
+@media screen {
+  .vector.magnified {
+    position: absolute;
+    inset: 0;
+    z-index: 9;
+    display: flex;
+    flex-direction: column;
+    padding: 35px 64px 50px;
+    background: var(--canvas);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .vector.magnified .art {
+    flex: 1;
+    min-height: 0;
+    position: relative;
+  }
+  .vector.magnified .art > svg {
+    height: 100%;
+    position: absolute;
+    inset: 0;
+  }
+  .vector.magnified .dim {
+    opacity: 0.06;
+  }
+}

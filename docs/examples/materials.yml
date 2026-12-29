@@ -1,0 +1,32 @@
+flight:
+  type: scene3d
+  src: docs/examples/probe.obj
+  options:
+    follow: true
+    trajectory: docs/examples/track.csv
+    cloud: docs/examples/surface.csv
+    seconds: 10
+  caption: 探头沿采样轨迹移动，蓝点表示起伏表面
+  credit: 合成几何数据 · t 为仿真时间（秒）
+curve:
+  type: plot
+  src: docs/examples/curve.csv
+  caption: 每 10 轮记录一次准确率，误差棒为一个标准差
+  cite: curve
+  credit: 模拟数据
+  options:
+    x: Epoch
+    xlabel: 训练轮数
+    ylabel: 准确率 (%)
+    series:
+      - {y: Model, label: 完整模型, error: SD}
+      - {y: Baseline, label: 基线}
+ablation:
+  type: table
+  src: docs/examples/ablation.csv
+  caption: 各模块对准确率与延迟的影响
+  credit: 模拟数据
+  options:
+    best:
+      准确率 (%): max
+      延迟 (ms): min
